@@ -1,0 +1,2 @@
+model,type,accuracy,precision,recall,f1,roc_auc,cv_accuracy,cv_recall,best_params,TN,FP,FN,TP
+Random Forest,ensemble,0.875,0.8691588785046729,0.9117647058823529,0.8899521531100478,0.9256336681013869,0.8487932159165036,0.8941884974405298,"{'model__max_depth': 10, 'model__max_features': 'log2', 'model__min_samples_leaf': 5, 'model__n_estimators': 300}",68,14,9,93
