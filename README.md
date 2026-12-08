@@ -4,7 +4,7 @@
 
 ARTI 308 - Machine Learning | Imam Abdulrahman Bin Faisal University
 
-**Team members:** [add the names of the team members]
+**Team members:** Dima Alabido, Halah Ghazi, and Hawra Almadeh.
 
 ## Overview
 
