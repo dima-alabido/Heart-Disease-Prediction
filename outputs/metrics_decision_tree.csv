@@ -1,0 +1,2 @@
+model,type,accuracy,precision,recall,f1,roc_auc,cv_accuracy,cv_recall,best_params,TN,FP,FN,TP
+Decision Tree,baseline,0.8206521739130435,0.8556701030927835,0.8137254901960784,0.8341708542713567,0.8924557627929222,0.8365576367533315,0.8524239686841313,"{'model__max_depth': 3, 'model__min_samples_split': 2}",68,14,19,83

@@ -1,0 +1,5 @@
+Feature Subset,k,Logistic Regression,Decision Tree,Random Forest,XGBoost,Mean Across Models
+All (13 features),13,0.9177,0.7836,0.9235,0.9238,0.8871
+Best 6 features,6,0.9087,0.7668,0.9014,0.8994,0.8691
+Best 3 features,3,0.8828,0.802,0.8581,0.8573,0.85
+Best 1 features,1,0.8189,0.8138,0.8138,0.8138,0.8151

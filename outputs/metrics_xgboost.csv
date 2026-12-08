@@ -1,0 +1,2 @@
+model,type,accuracy,precision,recall,f1,roc_auc,cv_accuracy,cv_recall,best_params,TN,FP,FN,TP
+XGBoost,ensemble,0.875,0.8691588785046729,0.9117647058823529,0.8899521531100478,0.9184002869440459,0.8610381138756873,0.886720867208672,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__n_estimators': 100}",68,14,9,93

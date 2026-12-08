@@ -1,0 +1,5 @@
+Model,Features Used,Accuracy,Precision,Recall,F1-Score,ROC-AUC,TN,FP,FN,TP
+Logistic Regression,13,0.8859,0.8932,0.902,0.8976,0.9334,71,11,10,92
+Decision Tree,13,0.8207,0.8557,0.8137,0.8342,0.8925,68,14,19,83
+Random Forest,13,0.8859,0.8785,0.9216,0.8995,0.926,69,13,8,94
+XGBoost,13,0.875,0.8692,0.9118,0.89,0.9184,68,14,9,93

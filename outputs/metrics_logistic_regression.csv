@@ -1,0 +1,2 @@
+model,type,accuracy,precision,recall,f1,roc_auc,cv_accuracy,cv_recall,best_params,TN,FP,FN,TP
+Logistic Regression,baseline,0.8858695652173914,0.900990099009901,0.8921568627450981,0.896551724137931,0.9343615494978479,0.8460721274811295,0.8695272508280638,{'model__C': 1},72,10,11,91
