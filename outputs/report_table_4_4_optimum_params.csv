@@ -1,5 +1,0 @@
-Technique,Optimal Parameters,Best 10-Fold CV ROC-AUC
-Logistic Regression,{'C': 0.1},0.92
-Decision Tree,{'max_depth': 3},0.9071
-Random Forest,"{'max_depth': 6, 'n_estimators': 300}",0.9307
-XGBoost,"{'learning_rate': 0.05, 'max_depth': 3}",0.929
